@@ -55,6 +55,91 @@
   }
 }
 
+.news {
+  --news-indent: 2.5em;
+
+  ul {
+    padding-inline-start: var(--news-indent);
+  }
+
+  > ul {
+    margin-bottom: 0.5em;
+  }
+
+  li {
+    position: relative;
+
+    &::marker {
+      color: transparent;
+    }
+
+    &::before {
+      clip-path: circle(30%);
+    }
+  }
+
+  li::before,
+  .news-archive > summary::before {
+    content: "";
+    position: absolute;
+    inset-inline-end: calc(100% + 0.5em);
+    top: 0.75em;
+    width: 0.55em;
+    height: 0.55em;
+    background: currentColor;
+    transform: translateY(-50%);
+  }
+}
+
+.news-archive {
+  position: relative;
+
+  > summary {
+    position: relative;
+    display: block;
+    width: fit-content;
+    margin-inline-start: var(--news-indent);
+    list-style: none;
+    color: var(--global-text-color);
+    color: color-mix(in srgb, var(--global-text-color) 80%, var(--global-bg-color));
+    cursor: pointer;
+
+    &::-webkit-details-marker {
+      display: none;
+    }
+
+    &::before {
+      clip-path: polygon(10% 5%, 90% 50%, 10% 95%);
+    }
+  }
+
+  > ul {
+    margin: 0;
+  }
+
+  &[open] {
+    padding-bottom: 1.5em;
+
+    > summary {
+      position: absolute;
+      inset-inline-start: 0;
+      bottom: 0;
+
+      &::before {
+        transform: translateY(-50%) rotate(-90deg);
+      }
+    }
+
+    .news-archive__more {
+      display: none;
+    }
+  }
+
+  &:not([open]) .news-archive__less {
+    display: none;
+  }
+}
+
 .page__content {
 
   h2 {

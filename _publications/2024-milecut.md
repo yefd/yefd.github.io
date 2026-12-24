@@ -9,10 +9,10 @@ venue: "The ACM Web Conference (WWW)"
 authors: "**Fuda Ye** and Shuangyin Li"
 paperurl: "https://doi.org/10.1145/3589334.3645349"
 codeurl: "https://github.com/yefd/MileCut"
-dataseturl: "https://github.com/yefd/MileCut#c3rd"
+dataseturl: "https://huggingface.co/datasets/yefd/C3RD"
 image: "publications/milecut.png"
 ---
 
 MileCut is a multi-view truncation framework for legal case retrieval. It exploits multi-view information from legal search and includes a released dataset for civil case retrieval.
 
-Links: [DOI](https://doi.org/10.1145/3589334.3645349) | [Code](https://github.com/yefd/MileCut)
+Links: [DOI](https://doi.org/10.1145/3589334.3645349) | [Code](https://github.com/yefd/MileCut) | [Dataset](https://huggingface.co/datasets/yefd/C3RD)
